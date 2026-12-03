@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet Atri | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="profile_name">Meet Atri</div>
+
+        <div class="topmenu">
+            <a href="#about-me">About Me</a>
+            <a href="#projects">Project Details</a>
+            <a href="#skills">Skills</a>
+            <a href="#recommendations">Recommendations</a>
+        </div>
+    </nav>
+
+    <!-- About Me Section -->
+    <section id="about-me" class="container">
+        <div class="profile_image">
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+                 alt="Meet Atri Profile Image"
+                 width="200">
+        </div>
+
+        <div>
+            <h1>Hi, I'm Meet Atri! 👋</h1>
+
+            <p>
+                I am a Computer Science and Technology engineering student
+                passionate about programming, web development, and emerging
+                technologies. I enjoy building innovative projects,
+                solving real-world problems, and continuously learning
+                new technical skills. My goal is to become a skilled
+                software engineer and create technology that makes a
+                positive impact.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Skills</h2>
+
+        <div class="all_skills">
+
+            <div class="skill">
+                <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png"
+                     alt="HTML Logo" width="50">
+                <h3>HTML</h3>
+                <p>Intermediate</p>
+            </div>
+
+            <div class="skill">
+                <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png"
+                     alt="CSS Logo" width="50">
+                <h3>CSS</h3>
+                <p>Intermediate</p>
+            </div>
+
+            <div class="skill">
+                <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png"
+                     alt="Java Logo" width="50">
+                <h3>Java</h3>
+                <p>Beginner</p>
+            </div>
+
+            <div class="skill">
+                <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png"
+                     alt="Python Logo" width="50">
+                <h3>Python</h3>
+                <p>Beginner</p>
+            </div>
+
+            <div class="skill">
+                <img src="https://cdn-icons-png.flaticon.com/512/4248/4248443.png"
+                     alt="MySQL Logo" width="50">
+                <h3>MySQL</h3>
+                <p>Beginner</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>Project Details</h2>
+
+        <div class="project">
+            <h3>AgriSmart AI</h3>
+            <ul>
+                <li>
+                    An AI-powered smart agriculture platform that helps
+                    farmers identify crop diseases and receive useful
+                    agricultural recommendations.
+                </li>
+            </ul>
+        </div>
+
+        <hr>
+
+        <div class="project">
+            <h3>Smart Campus Management System</h3>
+            <ul>
+                <li>
+                    A campus management application designed to organize
+                    student information, academic records, and administrative
+                    activities using a database.
+                </li>
+            </ul>
+        </div>
+
+        <hr>
+
+        <div class="project">
+            <h3>Mood Journal with Sentiment Analysis</h3>
+            <ul>
+                <li>
+                    A journaling application that analyzes written entries
+                    using sentiment analysis to understand daily moods
+                    and emotional patterns.
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Recommendations Section -->
+    <section id="recommendations">
+        <h2>Recommendations</h2>
+
+        <div class="all_recommendations" id="all_recommendations">
+
+            <div class="recommendation">
+                <span>&#8220;</span>
+                Meet is a dedicated learner who consistently puts effort
+                into understanding new concepts. His curiosity and
+                problem-solving approach make him a valuable team member.
+                <span>&#8221;</span>
+            </div>
+
+            <div class="recommendation">
+                <span>&#8220;</span>
+                Working with Meet is a positive experience. He approaches
+                challenges with patience and enthusiasm and always looks
+                for opportunities to improve his technical knowledge.
+                <span>&#8221;</span>
+            </div>
+
+            <div class="recommendation">
+                <span>&#8220;</span>
+                Meet has a strong interest in technology and software
+                development. His willingness to learn and collaborate
+                makes him capable of taking on challenging projects.
+                <span>&#8221;</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- New Recommendation Form -->
+    <section id="contact">
+        <h2>Leave a Recommendation</h2>
+
+        <div class="flex_center">
+            <fieldset>
+                <legend>Write your recommendation</legend>
+
+                <textarea id="new_recommendation"
+                          placeholder="Share your experience..."></textarea>
+            </fieldset>
+        </div>
+
+        <div class="flex_center">
+            <button id="recommend_btn" onclick="addRecommendation()">
+                Submit
+            </button>
+        </div>
+    </section>
+
+    <!-- Home Icon -->
+    <div class="iconbutton">
+        <a href="#top" aria-label="Go to top of page">
+            <svg xmlns="http://www.w3.org/2000/svg"
+                 viewBox="0 0 24 24"
+                 width="40"
+                 height="40">
+                <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+            </svg>
+        </a>
+    </div>
+
+    <!-- Popup -->
+    <div id="popup" class="popup">
+        <p>Thank you for submitting a recommendation!</p>
+        <button onclick="closePopup()">OK</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
